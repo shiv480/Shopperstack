@@ -1,0 +1,32 @@
+[
+    {
+        "url":"https://www.shoppersstack.com/",
+        "email":"shivani.naukudkar2004@gmail.com",
+        "password":"Abc$1234",
+        "searchoption":"shirt",
+        "name":"shivani",
+        "house":"123",
+        "street":"abc road",
+        "landmark":"dhiubd eiuf",
+        "country":"india",
+        "state":"maharashtra",
+        "city":"thane",
+        "pincode":"432101",
+        "phone":"1234567890",
+        "netpass":"KjdxveN",
+        "CardNumber" : "7445789612382095",
+        "CVV" : "942",
+        "PIN" : "2114",
+        "Expiry" : "11/31",
+        "Balance" : "100000",
+        "Issued By" : "IDHC Bank",
+        
+
+        "fname":"shizuka",
+        "lname":"nobi",
+        "cphone":"1234567890",
+        "cemail":"shivani.naukudkar@gmail.com",
+        "pass1":"St%789",
+        "cpass":"St%789"
+    }
+]
